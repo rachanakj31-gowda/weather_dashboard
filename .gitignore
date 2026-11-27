@@ -1,0 +1,5 @@
+# Dependencies and editor files
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
